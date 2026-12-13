@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>GTA: NAMANGAN CITY 3D — ULTIMATE</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+
+<body>
+    <div id="hud-top-left" class="glass-panel">
+        <div class="game-logo">GTA <span>NAMANGAN</span> <small>VICE EDITION</small></div>
+        <div id="district-label" class="district">Mening Uyim &amp; VIP Garaj</div>
+        <div id="mission-text" class="mission">Missiya yuklanmoqda...</div>
+        <div class="stats-row">
+            <span id="mode-label">Holat: Piyoda</span>
+            <span id="weapon-label" class="weapon">Qurol: Qo'lsiz</span>
+            <span id="speed-label">0 km/s</span>
+            <span id="time-label">Shafaq (19:30)</span>
+            <span id="wanted-label" class="wanted">Qidiruv: —</span>
+            <span id="score-label" class="money">$0</span>
+        </div>
+    </div>
+
+    <div id="hud-top-right" class="glass-panel controls">
+        <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Yurish / Haydash</div>
+        <div><kbd>Shift</kbd> Yugurish / Nitro Turbo</div>
+        <div><kbd>Space</kbd> Sakrash / Drift Tormoz</div>
+        <div><kbd>F</kbd> Mashinaga (YPX ga ham) chiqish</div>
+        <div><kbd>V</kbd> Qurol (AK-47 / Makarov)</div>
+        <div><kbd>O'ng Sichqoncha</kbd> Nishonga olish</div>
+        <div><kbd>Chap Sichqoncha</kbd> O'q otish</div>
+        <div><kbd>T</kbd> Shafaq / Tun / Kunduz</div>
+        <div><kbd>M</kbd> Ovozni yoqish / o'chirish</div>
+    </div>
+
+    <div id="crosshair">+</div>
+    <div id="action-prompt" class="action-prompt"></div>
+
+    <!-- Telefon / Sensorli boshqaruv paneli -->
+    <div id="mobile-controls">
+        <div class="dpad">
+            <button id="btn-up" class="m-btn" type="button">▲</button>
+            <div class="dpad-row">
+                <button id="btn-left" class="m-btn" type="button">◀</button>
+                <button id="btn-down" class="m-btn" type="button">▼</button>
+                <button id="btn-right" class="m-btn" type="button">▶</button>
+            </div>
+        </div>
+
+        <div class="action-pad">
+            <div class="pad-row">
+                <button id="btn-enter" class="m-btn accent" type="button">F</button>
+                <button id="btn-weapon" class="m-btn accent" type="button">V</button>
+                <button id="btn-time" class="m-btn small-btn" type="button">T</button>
+            </div>
+            <div class="pad-row">
+                <button id="btn-turbo" class="m-btn small-btn" type="button">TURBO</button>
+                <button id="btn-jump" class="m-btn small-btn" type="button">SAKRASH</button>
+                <button id="btn-aim" class="m-btn small-btn" type="button">NISHON</button>
+                <button id="btn-fire" class="m-btn fire-btn" type="button">OTISH</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="radar-wrapper">
+        <div class="radar-title">NAMANGAN GPS</div>
+        <canvas id="minimap" width="190" height="190"></canvas>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
